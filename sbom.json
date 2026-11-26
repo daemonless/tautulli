@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-11T23:13:27Z",
+  "generated": "2026-11-26T09:20:55Z",
   "image": "tautulli",
   "tags": {
     "latest-amd64": {
       "app_version": "v2.19.1",
       "arch": "amd64",
-      "generated": "2026-11-11T23:10:08Z",
+      "generated": "2026-11-26T09:19:58Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -252,7 +252,7 @@
               "MIT"
             ],
             "name": "brotli",
-            "version": "1.2.1,1"
+            "version": "1.2.1_1,1"
           },
           {
             "licenses": [
@@ -288,7 +288,7 @@
               "GPLv2"
             ],
             "name": "git-lite",
-            "version": "2.56.0"
+            "version": "2.56.1"
           },
           {
             "licenses": [
@@ -331,14 +331,14 @@
               "GPLv2"
             ],
             "name": "liblz4",
-            "version": "1.10.0_2,1"
+            "version": "1.11.1,1"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "libnghttp2",
-            "version": "1.70.0"
+            "version": "1.71.0"
           },
           {
             "licenses": [
@@ -389,7 +389,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.0"
+            "version": "2.9.3"
           },
           {
             "licenses": [
@@ -404,7 +404,7 @@
               "APACHE20"
             ],
             "name": "py312-cryptography",
-            "version": "50.0.1_1,1"
+            "version": "50.0.2,1"
           },
           {
             "licenses": [
@@ -418,7 +418,7 @@
               "BSD3CLAUSE"
             ],
             "name": "py312-pycparser",
-            "version": "3.0"
+            "version": "3.12"
           },
           {
             "licenses": [
@@ -439,7 +439,7 @@
               "PSFL"
             ],
             "name": "py312-sqlite3",
-            "version": "3.12.15_10"
+            "version": "3.12.16_10"
           },
           {
             "licenses": [
@@ -457,7 +457,7 @@
               "PSFL"
             ],
             "name": "python312",
-            "version": "3.12.15"
+            "version": "3.12.16"
           },
           {
             "licenses": [
@@ -495,7 +495,7 @@
           {
             "name": "cryptography",
             "purl": "",
-            "version": "50.0.1"
+            "version": "50.0.2"
           },
           {
             "name": "example",
@@ -515,7 +515,7 @@
           {
             "name": "pycparser",
             "purl": "",
-            "version": "3.0"
+            "version": "3.12"
           },
           {
             "name": "pyopenssl",
@@ -530,7 +530,7 @@
           {
             "name": "sqlite3",
             "purl": "",
-            "version": "3.12.15"
+            "version": "3.12.16"
           },
           {
             "name": "typing_extensions",
@@ -558,7 +558,7 @@
     "pkg-amd64": {
       "app_version": "2.18.1",
       "arch": "amd64",
-      "generated": "2026-11-11T23:09:55Z",
+      "generated": "2026-11-26T09:20:06Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -869,7 +869,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.0"
+            "version": "2.9.3"
           },
           {
             "licenses": [
@@ -884,14 +884,14 @@
               "APACHE20"
             ],
             "name": "py312-cryptography",
-            "version": "50.0.1_1,1"
+            "version": "50.0.2,1"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "py312-pycparser",
-            "version": "3.0"
+            "version": "3.12"
           },
           {
             "licenses": [
@@ -920,7 +920,7 @@
               "PSFL"
             ],
             "name": "py312-sqlite3",
-            "version": "3.12.15_10"
+            "version": "3.12.16_10"
           },
           {
             "licenses": [
@@ -938,7 +938,7 @@
               "PSFL"
             ],
             "name": "python312",
-            "version": "3.12.15"
+            "version": "3.12.16"
           },
           {
             "licenses": [
@@ -975,7 +975,7 @@
           {
             "name": "cryptography",
             "purl": "",
-            "version": "50.0.1"
+            "version": "50.0.2"
           },
           {
             "name": "example",
@@ -990,7 +990,7 @@
           {
             "name": "pycparser",
             "purl": "",
-            "version": "3.0"
+            "version": "3.12"
           },
           {
             "name": "pycryptodomex",
@@ -1010,7 +1010,7 @@
           {
             "name": "sqlite3",
             "purl": "",
-            "version": "3.12.15"
+            "version": "3.12.16"
           },
           {
             "name": "typing_extensions",
@@ -1038,7 +1038,7 @@
     "pkg-latest-amd64": {
       "app_version": "2.18.1",
       "arch": "amd64",
-      "generated": "2026-11-11T23:12:38Z",
+      "generated": "2026-11-26T09:19:31Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1349,7 +1349,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.0"
+            "version": "2.9.3"
           },
           {
             "licenses": [
@@ -1364,14 +1364,14 @@
               "APACHE20"
             ],
             "name": "py312-cryptography",
-            "version": "50.0.1_1,1"
+            "version": "50.0.2,1"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "py312-pycparser",
-            "version": "3.0"
+            "version": "3.12"
           },
           {
             "licenses": [
@@ -1400,7 +1400,7 @@
               "PSFL"
             ],
             "name": "py312-sqlite3",
-            "version": "3.12.15_10"
+            "version": "3.12.16_10"
           },
           {
             "licenses": [
@@ -1418,7 +1418,7 @@
               "PSFL"
             ],
             "name": "python312",
-            "version": "3.12.15"
+            "version": "3.12.16"
           },
           {
             "licenses": [
@@ -1455,7 +1455,7 @@
           {
             "name": "cryptography",
             "purl": "",
-            "version": "50.0.1"
+            "version": "50.0.2"
           },
           {
             "name": "example",
@@ -1470,7 +1470,7 @@
           {
             "name": "pycparser",
             "purl": "",
-            "version": "3.0"
+            "version": "3.12"
           },
           {
             "name": "pycryptodomex",
@@ -1490,7 +1490,7 @@
           {
             "name": "sqlite3",
             "purl": "",
-            "version": "3.12.15"
+            "version": "3.12.16"
           },
           {
             "name": "typing_extensions",

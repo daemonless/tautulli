@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-27T01:05:20Z",
+  "generated": "2026-12-01T12:28:07Z",
   "image": "tautulli",
   "tags": {
     "latest-aarch64": {
       "app_version": "v2.19.1",
       "arch": "aarch64",
-      "generated": "2026-11-27T01:02:53Z",
+      "generated": "2026-12-01T12:25:42Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -252,14 +252,14 @@
               "MIT"
             ],
             "name": "brotli",
-            "version": "1.2.1,1"
+            "version": "1.2.1_1,1"
           },
           {
             "licenses": [
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.132"
+            "version": "3.134"
           },
           {
             "licenses": [
@@ -267,6 +267,13 @@
             ],
             "name": "curl",
             "version": "8.23.0"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "dsu",
+            "version": "0.1.1"
           },
           {
             "licenses": [
@@ -389,7 +396,14 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.2"
+            "version": "2.9.3"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "pkg-slim",
+            "version": "0.1.3"
           },
           {
             "licenses": [
@@ -418,7 +432,7 @@
               "BSD3CLAUSE"
             ],
             "name": "py312-pycparser",
-            "version": "3.1"
+            "version": "3.12"
           },
           {
             "licenses": [
@@ -515,7 +529,7 @@
           {
             "name": "pycparser",
             "purl": "",
-            "version": "3.1"
+            "version": "3.12"
           },
           {
             "name": "pyopenssl",
@@ -544,7 +558,7 @@
       "source": "upstream",
       "summary": {
         "dotnet": 0,
-        "freebsd": 67,
+        "freebsd": 69,
         "go": 0,
         "java": 0,
         "node": 0,
@@ -552,13 +566,13 @@
         "python": 10,
         "ruby": 0,
         "rust": 0,
-        "total": 77
+        "total": 79
       }
     },
     "pkg-aarch64": {
       "app_version": "2.18.1",
       "arch": "aarch64",
-      "generated": "2026-11-27T01:02:57Z",
+      "generated": "2026-12-01T12:25:46Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -805,7 +819,14 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.132"
+            "version": "3.134"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "dsu",
+            "version": "0.1.1"
           },
           {
             "licenses": [
@@ -869,7 +890,14 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.2"
+            "version": "2.9.3"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "pkg-slim",
+            "version": "0.1.3"
           },
           {
             "licenses": [
@@ -891,7 +919,7 @@
               "BSD3CLAUSE"
             ],
             "name": "py312-pycparser",
-            "version": "3.1"
+            "version": "3.12"
           },
           {
             "licenses": [
@@ -990,7 +1018,7 @@
           {
             "name": "pycparser",
             "purl": "",
-            "version": "3.1"
+            "version": "3.12"
           },
           {
             "name": "pycryptodomex",
@@ -1024,7 +1052,7 @@
       "source": "pkg",
       "summary": {
         "dotnet": 0,
-        "freebsd": 57,
+        "freebsd": 59,
         "go": 0,
         "java": 0,
         "node": 0,
@@ -1032,13 +1060,13 @@
         "python": 10,
         "ruby": 0,
         "rust": 0,
-        "total": 67
+        "total": 69
       }
     },
     "pkg-latest-aarch64": {
       "app_version": "2.18.1",
       "arch": "aarch64",
-      "generated": "2026-11-27T01:03:01Z",
+      "generated": "2026-12-01T12:25:50Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1285,7 +1313,14 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.132"
+            "version": "3.134"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "dsu",
+            "version": "0.1.1"
           },
           {
             "licenses": [
@@ -1349,7 +1384,14 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.2"
+            "version": "2.9.3"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "pkg-slim",
+            "version": "0.1.3"
           },
           {
             "licenses": [
@@ -1371,7 +1413,7 @@
               "BSD3CLAUSE"
             ],
             "name": "py312-pycparser",
-            "version": "3.1"
+            "version": "3.12"
           },
           {
             "licenses": [
@@ -1470,7 +1512,7 @@
           {
             "name": "pycparser",
             "purl": "",
-            "version": "3.1"
+            "version": "3.12"
           },
           {
             "name": "pycryptodomex",
@@ -1504,7 +1546,7 @@
       "source": "pkg",
       "summary": {
         "dotnet": 0,
-        "freebsd": 57,
+        "freebsd": 59,
         "go": 0,
         "java": 0,
         "node": 0,
@@ -1512,7 +1554,7 @@
         "python": 10,
         "ruby": 0,
         "rust": 0,
-        "total": 67
+        "total": 69
       }
     }
   }

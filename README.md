@@ -18,14 +18,8 @@ Monitoring and tracking tool for Plex Media Server — tracks what is being watc
 | **Source** | [https://github.com/Tautulli/Tautulli](https://github.com/Tautulli/Tautulli) |
 | **Website** | [https://tautulli.com/](https://tautulli.com/) |
 
-## Version Tags
-| Tag | Description | Best For |
-| :--- | :--- | :--- |
-| `latest` | **Upstream Binary**. Built from official release. | Most users — recommended. |
-| `pkg` | **FreeBSD Quarterly**. Uses stable, tested packages. | Production stability. |
-| `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
-
 ## Prerequisites
+
 Before deploying, ensure your host environment is ready. See the [Quick Start Guide](https://daemonless.io/guides/quick-start) for host setup instructions.
 
 ## Deployment
@@ -113,6 +107,14 @@ Save the files above, then run `appjail-director up`.
 >
 > To avoid exposing ports, just remove the `expose` option in your `appjail-director.yml` or from your command-line arguments.
 
+### Fjord
+
+Install and manage **Tautulli** on FreeBSD with [fjord](https://fjord.daemonless.io):
+
+```bash
+fjord install tautulli
+```
+
 ### Bastille
 
 > [!WARNING]
@@ -159,6 +161,13 @@ Open `http://<server>:8181` from another machine (the server's own browser can't
 | Port | Protocol | Description |
 |------|----------|-------------|
 | `8181` | TCP | Web UI |
+
+## Version Tags
+| Tag | Description | Best For |
+| :--- | :--- | :--- |
+| `latest` | **Upstream Binary**. Built from official release. | Most users — recommended. |
+| `pkg` | **FreeBSD Quarterly**. Uses stable, tested packages. | Production stability. |
+| `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
 
 **Architectures:** amd64, aarch64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)

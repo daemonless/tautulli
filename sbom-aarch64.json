@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-03T12:55:12Z",
+  "generated": "2026-12-04T15:55:46Z",
   "image": "tautulli",
   "tags": {
     "latest-aarch64": {
       "app_version": "v2.19.1",
       "arch": "aarch64",
-      "generated": "2026-12-03T12:52:24Z",
+      "generated": "2026-12-04T15:52:48Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -252,7 +252,7 @@
               "MIT"
             ],
             "name": "brotli",
-            "version": "1.2.1_1,1"
+            "version": "1.2.1_2,1"
           },
           {
             "licenses": [
@@ -266,7 +266,7 @@
               "MIT"
             ],
             "name": "curl",
-            "version": "8.23.0"
+            "version": "8.23.0_1"
           },
           {
             "licenses": [
@@ -280,7 +280,7 @@
               "MIT"
             ],
             "name": "expat",
-            "version": "2.10.0"
+            "version": "2.11.0_1"
           },
           {
             "licenses": [
@@ -288,14 +288,14 @@
               "LGPL21+"
             ],
             "name": "gettext-runtime",
-            "version": "1.0_1"
+            "version": "1.0_2"
           },
           {
             "licenses": [
               "GPLv2"
             ],
             "name": "git-lite",
-            "version": "2.56.1"
+            "version": "2.56.1_1"
           },
           {
             "licenses": [
@@ -316,14 +316,14 @@
               "BSD2CLAUSE"
             ],
             "name": "libedit",
-            "version": "3.1.20260512,1"
+            "version": "3.1.20260512_1,1"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "libffi",
-            "version": "3.8.0"
+            "version": "3.8.2"
           },
           {
             "licenses": [
@@ -338,14 +338,14 @@
               "GPLv2"
             ],
             "name": "liblz4",
-            "version": "1.11.1,1"
+            "version": "1.11.1_1,1"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "libnghttp2",
-            "version": "1.71.0"
+            "version": "1.71.0_1"
           },
           {
             "licenses": [
@@ -359,7 +359,7 @@
               "BSD3CLAUSE"
             ],
             "name": "libssh2",
-            "version": "1.11.1_1,3"
+            "version": "1.11.1_2,3"
           },
           {
             "licenses": [
@@ -368,7 +368,7 @@
               "LGPL3+"
             ],
             "name": "libunistring",
-            "version": "1.4.2"
+            "version": "1.4.2_1"
           },
           {
             "licenses": [
@@ -389,14 +389,14 @@
               "BSD3CLAUSE"
             ],
             "name": "pcre2",
-            "version": "10.49"
+            "version": "10.49_1"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.3"
+            "version": "2.9.4"
           },
           {
             "licenses": [
@@ -418,14 +418,14 @@
               "APACHE20"
             ],
             "name": "py312-cryptography",
-            "version": "50.0.2,1"
+            "version": "50.0.2_1,1"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "py312-pip",
-            "version": "23.3.2_4"
+            "version": "23.3.2_5"
           },
           {
             "licenses": [
@@ -439,14 +439,14 @@
               "APACHE20"
             ],
             "name": "py312-pyopenssl",
-            "version": "26.4.0,1"
+            "version": "26.4.0_1,1"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "py312-setuptools",
-            "version": "63.1.0_3"
+            "version": "63.1.0_4"
           },
           {
             "licenses": [
@@ -471,21 +471,21 @@
               "PSFL"
             ],
             "name": "python312",
-            "version": "3.12.16"
+            "version": "3.12.16_1"
           },
           {
             "licenses": [
               "GPLv3"
             ],
             "name": "readline",
-            "version": "8.3.6"
+            "version": "8.3.6_1"
           },
           {
             "licenses": [
               "PD"
             ],
             "name": "sqlite3",
-            "version": "3.54.1,1"
+            "version": "3.54.1_1,1"
           },
           {
             "licenses": [
@@ -493,7 +493,7 @@
               "BSD3CLAUSE"
             ],
             "name": "zstd",
-            "version": "1.5.7_2"
+            "version": "1.5.7_3"
           }
         ],
         "go": [],
@@ -570,9 +570,9 @@
       }
     },
     "pkg-aarch64": {
-      "app_version": "2.18.1",
+      "app_version": "2.18.1_1",
       "arch": "aarch64",
-      "generated": "2026-12-03T12:52:28Z",
+      "generated": "2026-12-04T15:52:52Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -833,7 +833,7 @@
               "MIT"
             ],
             "name": "expat",
-            "version": "2.10.0"
+            "version": "2.11.0_1"
           },
           {
             "licenses": [
@@ -841,7 +841,7 @@
               "LGPL21+"
             ],
             "name": "gettext-runtime",
-            "version": "1.0_1"
+            "version": "1.0_2"
           },
           {
             "licenses": [
@@ -862,14 +862,14 @@
               "BSD2CLAUSE"
             ],
             "name": "libedit",
-            "version": "3.1.20260512,1"
+            "version": "3.1.20260512_1,1"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "libffi",
-            "version": "3.8.0"
+            "version": "3.8.2"
           },
           {
             "licenses": [
@@ -890,7 +890,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.3"
+            "version": "2.9.4"
           },
           {
             "licenses": [
@@ -912,7 +912,7 @@
               "APACHE20"
             ],
             "name": "py312-cryptography",
-            "version": "50.0.2,1"
+            "version": "50.0.2_1,1"
           },
           {
             "licenses": [
@@ -927,21 +927,21 @@
               "BSD2CLAUSE"
             ],
             "name": "py312-pycryptodomex",
-            "version": "3.24.1"
+            "version": "3.24.1_1"
           },
           {
             "licenses": [
               "APACHE20"
             ],
             "name": "py312-pyopenssl",
-            "version": "26.4.0,1"
+            "version": "26.4.0_1,1"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "py312-setuptools",
-            "version": "63.1.0_3"
+            "version": "63.1.0_4"
           },
           {
             "licenses": [
@@ -966,28 +966,28 @@
               "PSFL"
             ],
             "name": "python312",
-            "version": "3.12.16"
+            "version": "3.12.16_1"
           },
           {
             "licenses": [
               "GPLv3"
             ],
             "name": "readline",
-            "version": "8.3.6"
+            "version": "8.3.6_1"
           },
           {
             "licenses": [
               "PD"
             ],
             "name": "sqlite3",
-            "version": "3.54.1,1"
+            "version": "3.54.1_1,1"
           },
           {
             "licenses": [
               "GPLv3+"
             ],
             "name": "tautulli",
-            "version": "2.18.1"
+            "version": "2.18.1_1"
           }
         ],
         "go": [],
@@ -1064,9 +1064,9 @@
       }
     },
     "pkg-latest-aarch64": {
-      "app_version": "2.18.1",
+      "app_version": "2.18.1_1",
       "arch": "aarch64",
-      "generated": "2026-12-03T12:52:32Z",
+      "generated": "2026-12-04T15:52:54Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1327,7 +1327,7 @@
               "MIT"
             ],
             "name": "expat",
-            "version": "2.10.0"
+            "version": "2.11.0_1"
           },
           {
             "licenses": [
@@ -1335,7 +1335,7 @@
               "LGPL21+"
             ],
             "name": "gettext-runtime",
-            "version": "1.0_1"
+            "version": "1.0_2"
           },
           {
             "licenses": [
@@ -1356,14 +1356,14 @@
               "BSD2CLAUSE"
             ],
             "name": "libedit",
-            "version": "3.1.20260512,1"
+            "version": "3.1.20260512_1,1"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "libffi",
-            "version": "3.8.0"
+            "version": "3.8.2"
           },
           {
             "licenses": [
@@ -1384,7 +1384,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.3"
+            "version": "2.9.4"
           },
           {
             "licenses": [
@@ -1406,7 +1406,7 @@
               "APACHE20"
             ],
             "name": "py312-cryptography",
-            "version": "50.0.2,1"
+            "version": "50.0.2_1,1"
           },
           {
             "licenses": [
@@ -1421,21 +1421,21 @@
               "BSD2CLAUSE"
             ],
             "name": "py312-pycryptodomex",
-            "version": "3.24.1"
+            "version": "3.24.1_1"
           },
           {
             "licenses": [
               "APACHE20"
             ],
             "name": "py312-pyopenssl",
-            "version": "26.4.0,1"
+            "version": "26.4.0_1,1"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "py312-setuptools",
-            "version": "63.1.0_3"
+            "version": "63.1.0_4"
           },
           {
             "licenses": [
@@ -1460,28 +1460,28 @@
               "PSFL"
             ],
             "name": "python312",
-            "version": "3.12.16"
+            "version": "3.12.16_1"
           },
           {
             "licenses": [
               "GPLv3"
             ],
             "name": "readline",
-            "version": "8.3.6"
+            "version": "8.3.6_1"
           },
           {
             "licenses": [
               "PD"
             ],
             "name": "sqlite3",
-            "version": "3.54.1,1"
+            "version": "3.54.1_1,1"
           },
           {
             "licenses": [
               "GPLv3+"
             ],
             "name": "tautulli",
-            "version": "2.18.1"
+            "version": "2.18.1_1"
           }
         ],
         "go": [],

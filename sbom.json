@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T20:04:07Z",
+  "generated": "2026-12-15T15:35:14Z",
   "image": "tautulli",
   "tags": {
     "latest-amd64": {
@@ -1066,7 +1066,7 @@
     "pkg-latest-amd64": {
       "app_version": "2.18.1_1",
       "arch": "amd64",
-      "generated": "2026-12-01T10:31:15Z",
+      "generated": "2026-12-15T15:34:10Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1131,7 +1131,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -1250,7 +1250,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p7"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -1271,7 +1271,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p4"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -1313,7 +1313,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -1349,7 +1349,7 @@
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
@@ -1377,7 +1377,7 @@
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
@@ -1406,7 +1406,7 @@
               "APACHE20"
             ],
             "name": "py312-cryptography",
-            "version": "50.0.2_1,1"
+            "version": "51.0.1,1"
           },
           {
             "licenses": [
@@ -1428,7 +1428,7 @@
               "APACHE20"
             ],
             "name": "py312-pyopenssl",
-            "version": "26.4.0_1,1"
+            "version": "26.5.1,1"
           },
           {
             "licenses": [
@@ -1474,7 +1474,7 @@
               "PD"
             ],
             "name": "sqlite3",
-            "version": "3.54.1_1,1"
+            "version": "3.55.0,1"
           },
           {
             "licenses": [
@@ -1497,7 +1497,7 @@
           {
             "name": "cryptography",
             "purl": "",
-            "version": "50.0.2"
+            "version": "51.0.1"
           },
           {
             "name": "example",
@@ -1522,7 +1522,7 @@
           {
             "name": "pyopenssl",
             "purl": "",
-            "version": "26.4.0"
+            "version": "26.5.1"
           },
           {
             "name": "setuptools",

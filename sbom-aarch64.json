@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-17T13:12:23Z",
+  "generated": "2026-12-23T09:09:36Z",
   "image": "tautulli",
   "tags": {
     "latest-aarch64": {
       "app_version": "v2.19.2",
       "arch": "aarch64",
-      "generated": "2026-12-17T13:08:55Z",
+      "generated": "2026-12-23T09:06:49Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -259,14 +259,14 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "curl",
-            "version": "8.23.0_1"
+            "version": "8.24.0"
           },
           {
             "licenses": [
@@ -368,7 +368,7 @@
               "LGPL3+"
             ],
             "name": "libunistring",
-            "version": "1.4.2_1"
+            "version": "1.5"
           },
           {
             "licenses": [
@@ -418,7 +418,7 @@
               "APACHE20"
             ],
             "name": "py312-cryptography",
-            "version": "50.0.2_1,1"
+            "version": "51.0.1,1"
           },
           {
             "licenses": [
@@ -439,7 +439,7 @@
               "APACHE20"
             ],
             "name": "py312-pyopenssl",
-            "version": "26.4.0_1,1"
+            "version": "26.5.1,1"
           },
           {
             "licenses": [
@@ -485,7 +485,7 @@
               "PD"
             ],
             "name": "sqlite3",
-            "version": "3.54.1_1,1"
+            "version": "3.55.0,1"
           },
           {
             "licenses": [
@@ -493,7 +493,7 @@
               "BSD3CLAUSE"
             ],
             "name": "zstd",
-            "version": "1.5.7_3"
+            "version": "1.6.0_1"
           }
         ],
         "go": [],
@@ -509,7 +509,7 @@
           {
             "name": "cryptography",
             "purl": "",
-            "version": "50.0.2"
+            "version": "51.0.1"
           },
           {
             "name": "example",
@@ -534,7 +534,7 @@
           {
             "name": "pyopenssl",
             "purl": "",
-            "version": "26.4.0"
+            "version": "26.5.1"
           },
           {
             "name": "setuptools",
@@ -572,7 +572,7 @@
     "pkg-aarch64": {
       "app_version": "2.18.1_1",
       "arch": "aarch64",
-      "generated": "2026-12-17T13:09:00Z",
+      "generated": "2026-12-23T09:06:54Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -912,7 +912,7 @@
               "APACHE20"
             ],
             "name": "py312-cryptography",
-            "version": "50.0.2_1,1"
+            "version": "51.0.1,1"
           },
           {
             "licenses": [
@@ -934,7 +934,7 @@
               "APACHE20"
             ],
             "name": "py312-pyopenssl",
-            "version": "26.4.0_1,1"
+            "version": "26.5.1,1"
           },
           {
             "licenses": [
@@ -980,7 +980,7 @@
               "PD"
             ],
             "name": "sqlite3",
-            "version": "3.54.1_1,1"
+            "version": "3.55.0,1"
           },
           {
             "licenses": [
@@ -1003,7 +1003,7 @@
           {
             "name": "cryptography",
             "purl": "",
-            "version": "50.0.2"
+            "version": "51.0.1"
           },
           {
             "name": "example",
@@ -1028,7 +1028,7 @@
           {
             "name": "pyopenssl",
             "purl": "",
-            "version": "26.4.0"
+            "version": "26.5.1"
           },
           {
             "name": "setuptools",
@@ -1066,7 +1066,7 @@
     "pkg-latest-aarch64": {
       "app_version": "2.18.1_1",
       "arch": "aarch64",
-      "generated": "2026-12-17T13:09:05Z",
+      "generated": "2026-12-23T09:06:58Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1406,7 +1406,7 @@
               "APACHE20"
             ],
             "name": "py312-cryptography",
-            "version": "50.0.2_1,1"
+            "version": "51.0.1,1"
           },
           {
             "licenses": [
@@ -1428,7 +1428,7 @@
               "APACHE20"
             ],
             "name": "py312-pyopenssl",
-            "version": "26.4.0_1,1"
+            "version": "26.5.1,1"
           },
           {
             "licenses": [
@@ -1474,7 +1474,7 @@
               "PD"
             ],
             "name": "sqlite3",
-            "version": "3.54.1_1,1"
+            "version": "3.55.0,1"
           },
           {
             "licenses": [
@@ -1497,7 +1497,7 @@
           {
             "name": "cryptography",
             "purl": "",
-            "version": "50.0.2"
+            "version": "51.0.1"
           },
           {
             "name": "example",
@@ -1522,7 +1522,7 @@
           {
             "name": "pyopenssl",
             "purl": "",
-            "version": "26.4.0"
+            "version": "26.5.1"
           },
           {
             "name": "setuptools",

@@ -3,7 +3,7 @@ name: tautulli
 x-daemonless:
   title: "Tautulli"
   icon: ":simple-plex:"
-  category: "Media Servers"
+  category: "Media & Photos"
   description: "Monitoring and tracking tool for Plex Media Server — tracks what is being watched, who is watching, and when."
   upstream_url: "https://github.com/Tautulli/Tautulli"
   web_url: "https://tautulli.com/"
